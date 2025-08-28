@@ -13,8 +13,8 @@ public class MainViewModel extends ViewModel {
     public MutableLiveData<Boolean> getIsUrl() {
         return isUrl;
     }
-    public void setIsUrl(boolean isUrl) {
-        this.isUrl = isUrl;
+    public void setIsUrl(boolean Url) {
+        isUrl.postValue(Url);
     }
     public void setQrResult(String qrResult) {
         this.qrResult.setValue(qrResult);
